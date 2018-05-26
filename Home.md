@@ -4,6 +4,7 @@
 * Change timestamp to local date time.
 * Add domain validation.
 * Tidy up application.properties everywhere.
+* Add validation.
 
 # Points to note
 
