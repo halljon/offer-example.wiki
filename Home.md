@@ -1,6 +1,6 @@
 # Things to do 
 
-## Domain
+* Exception handling at controller or service.
 * Change timestamp to local date time.
 * Add domain validation.
 * Tidy up application.properties everywhere.
