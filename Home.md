@@ -3,10 +3,10 @@
 ## Domain
 * Change timestamp to local date time.
 * Add domain validation.
-
+* Tidy up application.properties everywhere.
 
 # Points to note
 
-Application context slicing by virtue of repository module.
-Application context slicing using Spring Boot's support.
+* Application context slicing by virtue of repository module.
+* Application context slicing using Spring Boot's support.
 
