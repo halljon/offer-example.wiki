@@ -4,7 +4,7 @@
 * Change timestamp to local date time.
 * Add domain validation.
 * Tidy up application.properties everywhere.
-* Add validation.
+* Add note about being careful with H2 local file locking - i.e. make sure it isn't locked.
 
 # Points to note
 
