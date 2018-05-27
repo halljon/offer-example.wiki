@@ -5,6 +5,7 @@
 * Add domain validation.
 * Tidy up application.properties everywhere.
 * Add note about being careful with H2 local file locking - i.e. make sure it isn't locked.
+* Look at the //TODO: comments
 
 # Points to note
 
