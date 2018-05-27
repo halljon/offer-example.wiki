@@ -6,6 +6,7 @@
 * Tidy up application.properties everywhere.
 * Add note about being careful with H2 local file locking - i.e. make sure it isn't locked.
 * Look at the //TODO: comments
+* DateService created so more control over dates could be added - i.e. to control what date/time it is beyond current system time.
 
 # Points to note
 
