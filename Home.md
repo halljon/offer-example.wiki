@@ -8,6 +8,7 @@
 * Look at the //TODO: comments
 * DateService created so more control over dates could be added - i.e. to control what date/time it is beyond current system time.
 * Auditing and accountability columns omitted.
+* Request correlation id.
 
 
 # Points to note
